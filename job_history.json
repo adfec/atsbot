@@ -1,16 +1,6 @@
 {
   "senior_swe": [
     {
-      "first_seen": "2026-11-19",
-      "title": "Senior Full Stack Engineer (Backend-oriented), Growth - Platform",
-      "company": "CookUnity",
-      "url": "https://jobicy.com/jobs/163197-senior-full-stack-engineer-backend-oriented-growth-platform",
-      "location": "LATAM",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:CookUnity:163197"
-    },
-    {
       "first_seen": "2026-11-24",
       "title": "Senior Software Engineer, Identity",
       "company": "twilio",
@@ -31,38 +21,6 @@
       "dedupe_key": "ashby:thoughtworks:661c5ab0-3c75-4f42-9038-dec31a92a6f0"
     }
   ],
-  "engineering_manager": [
-    {
-      "first_seen": "2026-11-20",
-      "title": "Software Engineering Manager - Sustaining Engineering",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering",
-      "location": "LATAM,  Canada,  USA",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:Canonical:163582"
-    },
-    {
-      "first_seen": "2026-11-20",
-      "title": "Engineering Manager - Developer Tools (Starcraft)",
-      "company": "Canonical",
-      "url": "https://jobicy.com/jobs/163575-engineering-manager-developer-tools-starcraft",
-      "location": "LATAM,  Canada,  USA",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:Canonical:163575"
-    }
-  ],
-  "solutions_architect": [
-    {
-      "first_seen": "2026-11-19",
-      "title": "Senior Workday Solutions Architect",
-      "company": "Launchpad Technologies",
-      "url": "https://jobicy.com/jobs/163195-senior-workday-solutions-architect",
-      "location": "LATAM",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:Launchpad Technologies:163195"
-    }
-  ]
+  "engineering_manager": [],
+  "solutions_architect": []
 }
