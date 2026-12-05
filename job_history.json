@@ -1,16 +1,6 @@
 {
   "senior_swe": [
     {
-      "first_seen": "2026-11-24",
-      "title": "Senior Software Engineer, Identity",
-      "company": "twilio",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8056276",
-      "location": "Remote - US",
-      "score": 1,
-      "source": "company",
-      "dedupe_key": "greenhouse:twilio:8056276"
-    },
-    {
       "first_seen": "2026-11-25",
       "title": "Senior Full Stack Developer (Node.js, React, Typescript, Java, Kotlin)",
       "company": "thoughtworks",
@@ -19,6 +9,16 @@
       "score": 1,
       "source": "company",
       "dedupe_key": "ashby:thoughtworks:661c5ab0-3c75-4f42-9038-dec31a92a6f0"
+    },
+    {
+      "first_seen": "2026-12-05",
+      "title": "Senior Backend Engineer (Ingeniero Backend Senior) - Remote First",
+      "company": "clara",
+      "url": "https://job-boards.greenhouse.io/clara/jobs/5317618007",
+      "location": "Bogota D.C. / DC / Colombia; Mexico City / CDMX / Mexico; Sao Paulo / SP / Brazil",
+      "score": 1,
+      "source": "company",
+      "dedupe_key": "greenhouse:clara:5317618007"
     }
   ],
   "engineering_manager": [],
