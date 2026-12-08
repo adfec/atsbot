@@ -9,6 +9,16 @@
       "score": 1,
       "source": "company",
       "dedupe_key": "greenhouse:clara:5317618007"
+    },
+    {
+      "first_seen": "2026-12-08",
+      "title": "Senior/Staff Engineer - Agent Shield",
+      "company": "twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
+      "location": "Remote - US",
+      "score": 1,
+      "source": "company",
+      "dedupe_key": "greenhouse:twilio:8458308"
     }
   ],
   "engineering_manager": [],
