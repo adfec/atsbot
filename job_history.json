@@ -19,6 +19,16 @@
       "score": 1,
       "source": "company",
       "dedupe_key": "greenhouse:twilio:8458308"
+    },
+    {
+      "first_seen": "2026-12-10",
+      "title": "Senior Software Engineer",
+      "company": "Doximity",
+      "url": "https://jobicy.com/jobs/168215-senior-software-engineer-36",
+      "location": "LATAM,  Canada,  USA",
+      "score": 1,
+      "source": "role_search",
+      "dedupe_key": "jobicy:Doximity:168215"
     }
   ],
   "engineering_manager": [],
