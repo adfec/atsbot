@@ -31,6 +31,17 @@
       "dedupe_key": "jobicy:Doximity:168215"
     }
   ],
-  "engineering_manager": [],
+  "engineering_manager": [
+    {
+      "first_seen": "2026-12-11",
+      "title": "Senior Engineering Manager, Verification and Agent Platform",
+      "company": "twilio",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405820",
+      "location": "Remote - US",
+      "score": 1,
+      "source": "company",
+      "dedupe_key": "greenhouse:twilio:8405820"
+    }
+  ],
   "solutions_architect": []
 }
