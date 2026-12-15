@@ -29,6 +29,36 @@
       "score": 1,
       "source": "role_search",
       "dedupe_key": "jobicy:Doximity:168215"
+    },
+    {
+      "first_seen": "2026-12-15",
+      "title": "Senior Full Stack Developer ",
+      "company": "thoughtworks",
+      "url": "https://jobs.ashbyhq.com/thoughtworks/bee3ff0f-c2ac-4c76-9e61-bd48c6e1ad29",
+      "location": "TW Xi'an",
+      "score": 1,
+      "source": "company",
+      "dedupe_key": "ashby:thoughtworks:bee3ff0f-c2ac-4c76-9e61-bd48c6e1ad29"
+    },
+    {
+      "first_seen": "2026-12-15",
+      "title": "Senior Software Engineer, Product/AI",
+      "company": "Customer.io",
+      "url": "https://jobicy.com/jobs/168905-senior-software-engineer-product-ai-2",
+      "location": "LATAM,  Canada,  USA",
+      "score": 1,
+      "source": "role_search",
+      "dedupe_key": "jobicy:Customer.io:168905"
+    },
+    {
+      "first_seen": "2026-12-15",
+      "title": "Senior Software Engineer, Backend",
+      "company": "Customer.io",
+      "url": "https://jobicy.com/jobs/168904-senior-software-engineer-backend-6",
+      "location": "LATAM,  Canada,  USA",
+      "score": 1,
+      "source": "role_search",
+      "dedupe_key": "jobicy:Customer.io:168904"
     }
   ],
   "engineering_manager": [
