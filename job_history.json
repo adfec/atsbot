@@ -1,16 +1,6 @@
 {
   "senior_swe": [
     {
-      "first_seen": "2026-12-05",
-      "title": "Senior Backend Engineer (Ingeniero Backend Senior) - Remote First",
-      "company": "clara",
-      "url": "https://job-boards.greenhouse.io/clara/jobs/5317618007",
-      "location": "Bogota D.C. / DC / Colombia; Mexico City / CDMX / Mexico; Sao Paulo / SP / Brazil",
-      "score": 1,
-      "source": "company",
-      "dedupe_key": "greenhouse:clara:5317618007"
-    },
-    {
       "first_seen": "2026-12-08",
       "title": "Senior/Staff Engineer - Agent Shield",
       "company": "twilio",
