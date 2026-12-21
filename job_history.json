@@ -1,16 +1,6 @@
 {
   "senior_swe": [
     {
-      "first_seen": "2026-12-10",
-      "title": "Senior Software Engineer",
-      "company": "Doximity",
-      "url": "https://jobicy.com/jobs/168215-senior-software-engineer-36",
-      "location": "LATAM,  Canada,  USA",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:Doximity:168215"
-    },
-    {
       "first_seen": "2026-12-15",
       "title": "Senior Full Stack Developer ",
       "company": "thoughtworks",
@@ -51,6 +41,16 @@
       "score": 1,
       "source": "company",
       "dedupe_key": "greenhouse:twilio:8405820"
+    },
+    {
+      "first_seen": "2026-12-21",
+      "title": "Senior Engineering Manager",
+      "company": "FirstPrinciples",
+      "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+      "location": "Anywhere",
+      "score": 1,
+      "source": "role_search",
+      "dedupe_key": "jobicy:FirstPrinciples:170195"
     }
   ],
   "solutions_architect": []
