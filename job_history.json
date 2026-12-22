@@ -29,19 +29,19 @@
       "score": 1,
       "source": "role_search",
       "dedupe_key": "jobicy:Customer.io:168904"
+    },
+    {
+      "first_seen": "2026-12-22",
+      "title": "Senior Software Engineer (.NET/C++)",
+      "company": "endava",
+      "url": "https://api.smartrecruiters.com/v1/companies/endava/postings/744000168606569",
+      "location": "Remote, us",
+      "score": 1,
+      "source": "company",
+      "dedupe_key": "smartrecruiters:endava:744000168606569"
     }
   ],
   "engineering_manager": [
-    {
-      "first_seen": "2026-12-11",
-      "title": "Senior Engineering Manager, Verification and Agent Platform",
-      "company": "twilio",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405820",
-      "location": "Remote - US",
-      "score": 1,
-      "source": "company",
-      "dedupe_key": "greenhouse:twilio:8405820"
-    },
     {
       "first_seen": "2026-12-21",
       "title": "Senior Engineering Manager",
