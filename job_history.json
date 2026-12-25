@@ -39,6 +39,16 @@
       "score": 1,
       "source": "company",
       "dedupe_key": "smartrecruiters:endava:744000168606569"
+    },
+    {
+      "first_seen": "2026-12-25",
+      "title": "Senior Software Engineer",
+      "company": "Tremendous",
+      "url": "https://jobicy.com/jobs/171240-senior-software-engineer-43",
+      "location": "LATAM,  Canada,  USA",
+      "score": 1,
+      "source": "role_search",
+      "dedupe_key": "jobicy:Tremendous:171240"
     }
   ],
   "engineering_manager": [
