@@ -23,16 +23,6 @@
   ],
   "engineering_manager": [
     {
-      "first_seen": "2026-12-21",
-      "title": "Senior Engineering Manager",
-      "company": "FirstPrinciples",
-      "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
-      "location": "Anywhere",
-      "score": 1,
-      "source": "role_search",
-      "dedupe_key": "jobicy:FirstPrinciples:170195"
-    },
-    {
       "first_seen": "2026-12-26",
       "title": "Cloud Engineering Manager",
       "company": "Canonical",
